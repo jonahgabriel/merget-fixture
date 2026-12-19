@@ -2,5 +2,5 @@
 
 
 def sum_items(items: list[float]) -> float:
-    """Return the sum of the items."""
-    return float(sum(items))
+    """Return the sum of the items, rounded to 2 places."""
+    return round(float(sum(items)), 2)
